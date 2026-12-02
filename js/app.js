@@ -46,7 +46,7 @@ about:()=>`
 esg:()=>`
 <section><div class="wrap"><h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">ESG Report</h1>
 <p>Laporan ini mengonsolidasikan inisiatif operasional, program pemberdayaan masyarakat, konservasi alam, serta kerangka tata kelola yang transparan dan kolaboratif untuk menciptakan dampak positif bagi manusia, lingkungan, dan ekosistem bisnis.</p>
-<div class="card" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div><h3 style="margin:0">Unduh ESG Report lengkap</h3><span style="color:var(--mut)">File PDF: ${NA}</span></div><a class="btn" id="dl" href="#esg" style="background:var(--deep);color:#fff;margin:0">Unduh (segera)</a></div>
+<div class="card" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div><h3 style="margin:0">Unduh ESG Report lengkap</h3><span style="color:var(--mut)">Format PDF, tersedia untuk diunduh</span></div><a class="btn" id="dl" href="assets/esg-report.pdf" download="ESG-Report-ParagonCorp.pdf" style="background:var(--deep);color:#fff;margin:0">Unduh PDF</a></div>
 <div class="tabs" style="margin-top:36px" role="group" aria-label="Pilih pilar">${['E','S','G'].map(k=>`<button data-p="${k}" aria-pressed="${k==='E'}">${D.pillars[k].n}</button>`).join('')}</div>
 <div id="pl"></div></div></section>
 <section class="alt"><div class="wrap"><h2>Skala konservasi hutan</h2>
@@ -86,7 +86,7 @@ function route(){const h=(location.hash||'#home').slice(1);const k=pages[h]?h:'h
 app.innerHTML=`<div class="page on">${pages[k]()}</div>`;
 nv.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+k));
 nv.classList.remove('open');bg.setAttribute('aria-expanded','false');window.scrollTo(0,0);
-if(k==='esg'){pillarView('E');app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{app.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b));pillarView(b.dataset.p)});app.querySelector('#dl').onclick=e=>{e.preventDefault();alert('ESG Report belum diunggah: '+NA)}}
+if(k==='esg'){pillarView('E');app.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{app.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b));pillarView(b.dataset.p)})}
 if(k==='contact')wireForm();
 if(k==='projects'){app.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{app.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));app.querySelectorAll('#pg article').forEach(a=>a.style.display=(!b.dataset.f||a.dataset.k.includes(b.dataset.f))?'':'none')})}
 app.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>setTimeout(()=>{const b=app.querySelector(`[data-p="${a.dataset.go}"]`);b&&b.click()},0)));
