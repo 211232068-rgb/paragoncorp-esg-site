@@ -2,7 +2,7 @@ const C={E:'var(--E)',S:'var(--S)',G:'var(--G)'};
 const pill=k=>`<span class="pill ${k}">${D.pillars[k].n}</span>`;
 const ph=(t)=>`<div class="ph" data-slot="foto">[FOTO BELUM TERSEDIA]<br>${t}</div>`;
 const stat=s=>`<div class="card stat"><b>${s[0]}</b><span>${s[1]}</span></div>`;
-const pj=p=>`<article class="card" data-k="${p[1].join('')}">${p[4]?`<img class="pj" src="${p[4]}" alt="${p[0]}">`:ph(p[0])}${p[1].map(pill).join('')}<h3>${p[0]}</h3><p>${p[2]}</p><small style="color:var(--mut)">${p[3]}</small></article>`;
+const pj=p=>`<article class="card" data-k="${p[1].join('')}">${p[4]?`<img class="pj" src="${p[4]}" alt="${p[0]}" loading="lazy" onerror="this.outerHTML='<div class=&quot;ph&quot;>[FOTO BELUM TERSEDIA]</div>'">`:ph(p[0])}${p[1].map(pill).join('')}<h3>${p[0]}</h3><p>${p[2]}</p><small style="color:var(--mut)">${p[3]}</small></article>`;
 const pillarCard=k=>{const P=D.pillars[k];return `<div class="card pillar" style="--c:${C[k]}"><h3>${P.n}</h3><p>${P.d}</p><a href="#esg" data-go="${k}">Lihat detail ${P.t}</a></div>`};
 
 const pages={
