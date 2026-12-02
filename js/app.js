@@ -67,10 +67,10 @@ projects:()=>`
 
 contact:()=>`
 <section><div class="wrap"><h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Contact</h1>
-<div class="grid g2"><div class="card"><h3>Kantor pusat</h3><p>Jakarta Selatan, Indonesia.<br>Alamat lengkap: ${NA}</p>
-<h3>Email & telepon</h3><p>Email: ${NA}<br>Telepon: ${NA}</p></div>
-<div class="card"><h3>Kanal resmi</h3><p>Situs & berita: <a href="https://www.paragon-innovation.com" target="_blank" rel="noopener">paragon-innovation.com</a><br>Media sosial: ${NA}</p>
-<p>Informasi capaian program disampaikan melalui kanal berita resmi dan forum publik perusahaan.</p></div></div><div class="card" style="margin-top:20px"><h3>Kirim pesan</h3>
+<div class="grid g2"><div class="card"><h3>Kantor pusat</h3><p>Jl. Swadarma Raya, Ulujami, Pesanggrahan, Jakarta Selatan, DKI Jakarta 12250.</p>
+<h3>Email & telepon</h3><p>Email: <a href="mailto:customercare@paracorpgroup.com">customercare@paracorpgroup.com</a><br>Telepon: <a href="tel:08041401123">0804 140 1123</a> (Customer Care)</p></div>
+<div class="card"><h3>Kanal resmi</h3><p>Situs resmi: <a href="https://www.paragon-innovation.com" target="_blank" rel="noopener">www.paragon-innovation.com</a><br>Instagram: <a href="https://www.instagram.com/paragoncorp/" target="_blank" rel="noopener">@paragoncorp</a><br>LinkedIn: <a href="https://www.linkedin.com/company/paragoncorp/" target="_blank" rel="noopener">ParagonCorp</a><br>TikTok: <a href="https://www.tiktok.com/@paragoncorp" target="_blank" rel="noopener">@paragoncorp</a></p>
+<p>Informasi mengenai aktivitas, inovasi, program keberlanjutan, dan capaian perusahaan disampaikan melalui situs web serta kanal komunikasi resmi ParagonCorp.</p></div></div><div class="card" style="margin-top:20px"><h3>Kirim pesan</h3>
 <form class="fm" id="cf" novalidate>
 <div class="r"><label>Nama<input name="nama" autocomplete="name" required><span class="er"></span></label>
 <label>Email<input name="email" type="email" autocomplete="email" required><span class="er"></span></label></div>
